@@ -1,8 +1,18 @@
 {
+  "id": "/",
   "name": "FIBOKids",
   "short_name": "FIBOKids",
+  "description": "Safe, fun educational videos for kids: cartoons, science, history, animals, robotics, nature and more. Download videos to watch offline.",
   "start_url": "./index.html",
+  "scope": "./",
   "display": "standalone",
+  "orientation": "any",
+  "lang": "en",
+  "categories": [
+    "education",
+    "kids",
+    "entertainment"
+  ],
   "background_color": "#eef3ff",
   "theme_color": "#0b1b3f",
   "icons": [
@@ -17,6 +27,12 @@
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
+    },
+    {
+      "src": "icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
     }
   ]
 }
