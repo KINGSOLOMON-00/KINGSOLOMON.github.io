@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FIBOKids Learn</title>
+    <meta name="theme-color" content="#1b1f4b">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icon-192.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="top">
+      <h1><img src="icon-192.png" alt="" class="logo">FIBOKids <span>Learn</span></h1>
+    <div class="top-actions">
+      <button id="parentBtn" class="pill" aria-label="Parent area">Parents</button>
+    </div>
+  </header>
+
+  <main>
+    <div class="search-row">
+      <input id="search" type="search" placeholder="Search videos" aria-label="Search videos">
+    </div>
+
+    <nav id="categories" class="cats" aria-label="Categories"></nav>
+
+    <p id="status" class="status" role="status"></p>
+    <section id="grid" class="grid" aria-live="polite"></section>
+  </main>
+
+  <!-- Video player -->
+  <dialog id="playerDialog" class="player">
+    <div class="player-head">
+      <h2 id="playerTitle"></h2>
+      <button id="closePlayer" class="pill">Close</button>
+    </div>
+    <video id="player" controls playsinline></video>
+    <p id="playerDesc"></p>
+  </dialog>
+
+  <!-- Parent gate -->
+  <dialog id="gateDialog" class="gate">
+    <h2>Parents only</h2>
+    <p id="gateQuestion"></p>
+    <input id="gateAnswer" type="number" inputmode="numeric" aria-label="Answer">
+    <p id="gateError" class="error" hidden>That is not right. Try again.</p>
+    <div class="row">
+      <button id="gateCancel" class="pill ghost">Cancel</button>
+      <button id="gateOk" class="pill">Continue</button>
+    </div>
+  </dialog>
+
+  <!-- Parent area -->
+  <dialog id="parentDialog" class="gate">
+    <h2>Parent area</h2>
+    <p id="planText"></p>
+    <div class="row col">
+      <button id="subscribeBtn" class="pill">Unlock premium (demo)</button>
+      <button id="clearDownloads" class="pill ghost">Delete all downloads</button>
+      <button id="parentClose" class="pill ghost">Close</button>
+    </div>
+    <p class="small">In the real app, the Unlock button opens Mobile Money or card payment (Paystack, Flutterwave or Hubtel).</p>
+  </dialog>
+
+  <div id="toast" class="toast" role="status" hidden></div>
+
+  <script src="app.js"></script>
+</body>
+</html>

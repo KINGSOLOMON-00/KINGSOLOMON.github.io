@@ -1,0 +1,72 @@
+[
+  {
+    "id": "v1",
+    "title": "Big Buck Bunny",
+    "category": "cartoons",
+    "age": "5-10",
+    "premium": false,
+    "duration": "10 min",
+    "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "description": "A giant rabbit teaches three bullies a lesson. (Blender Foundation, CC-BY. Placeholder: replace with your own video.)"
+  },
+  {
+    "id": "v2",
+    "title": "Elephants Dream",
+    "category": "scifi",
+    "age": "7-12",
+    "premium": true,
+    "duration": "11 min",
+    "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4",
+    "description": "Two strangers explore a strange machine world. (Blender Foundation, CC-BY. Placeholder.)"
+  },
+  {
+    "id": "v3",
+    "title": "Sintel",
+    "category": "history",
+    "age": "8-12",
+    "premium": true,
+    "duration": "15 min",
+    "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4",
+    "description": "A young woman searches for a lost friend. (Blender Foundation, CC-BY. Placeholder.)"
+  },
+  {
+    "id": "v4",
+    "title": "Tears of Steel",
+    "category": "robotics",
+    "age": "8-12",
+    "premium": true,
+    "duration": "12 min",
+    "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    "description": "Scientists and robots face a big challenge. (Blender Foundation, CC-BY. Placeholder.)"
+  },
+  {
+    "id": "v5",
+    "title": "Sample: Volcano Facts",
+    "category": "volcanoes",
+    "age": "5-10",
+    "premium": false,
+    "duration": "1 min",
+    "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4",
+    "description": "Placeholder clip. Replace with your own volcano explainer."
+  },
+  {
+    "id": "v6",
+    "title": "Sample: Animals of Africa",
+    "category": "animals",
+    "age": "5-10",
+    "premium": true,
+    "duration": "1 min",
+    "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4",
+    "description": "Placeholder clip. Replace with your own animals video."
+  },
+  {
+    "id": "v7",
+    "title": "Sample: Nature Walk",
+    "category": "nature",
+    "age": "5-10",
+    "premium": false,
+    "duration": "1 min",
+    "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoyrides.mp4",
+    "description": "Placeholder clip. Replace with your own nature video."
+  }
+]
